@@ -6,13 +6,13 @@ Common mistake checklist
 
 Be sure you got these right, not opposite:
 
-* it's / its: A contraction of **it is** / It has **its** own … (possessive pronoun)
-* you're / your: A contraction of **you are** / You have **your** own … (possessive pronoun)
-* they're / their / there: A contraction of **they are** / They have **their** own … (possessive pronoun) / **there** is the answer to where
-* than / then: Less or more **than** / **then** is the answer to when
-* affect / effect: **To affect** is a verb / **The effect** is a noun
-* rational / rationale: **To be rational** is an adjective / **The rationale** for something (the reason behind) is a noun
-* lose / loose: **To lose** is a verb / **Being loose** is an adjective
+* it's ≠ its: A contraction of **it is** ≠ It has **its** own … (possessive pronoun)
+* you're ≠ your: A contraction of **you are** ≠ You have **your** own … (possessive pronoun)
+* they're ≠ their ≠ there: A contraction of **they are** ≠ They have **their** own … (possessive pronoun) ≠ **there** is the answer to where
+* than ≠ then: Less or more **than** ≠ **then** is the answer to when
+* affect ≠ effect: **To affect** is a verb ≠ **The effect** is a noun
+* rational ≠ rationale: **To be rational** is an adjective ≠ **The rationale** for something (the reason behind) is a noun
+* lose ≠ loose: **To lose** is a verb ≠ **Being loose** is an adjective
 
 Tip:
 
@@ -27,15 +27,34 @@ Bad (not what you meant):
 
 > I have few friends
 
+What it means to the reader:
+
+> I have **very** few friends
+
 Good:
 
-> I have a few friends
+> I have **a** few friends
 
-In a full sentence, each singular noun must be either definite (`the`) or indefinite (`a`).
+Bad (not what you meant):
+
+> Following good practice is outdated
+
+What it means to the reader:
+
+> Following **every** good practice is outdated
+
+Good:
+
+> **The** following good practice is outdated
+
+In a full sentence, every singular noun must be either definite (`the`) or indefinite (`a`).
 This is marked with an article (`a/the`) unless a more specific quantifier word stands in its position,
-such as "one", "each" or a personal pronoun.
+such as "one", "each", "this", "that" or a personal pronoun.
 
-Corollary: Otherwise, it's not a full sentence. Which is fine for example in a headline.
+Tip:
+
+Otherwise, it's not a full sentence.
+Which is fine if that's not what you are writing, such as a headline.
 
 This does not apply to:
 
@@ -84,12 +103,12 @@ This is not a fault of English, the language,
 only its writing conventions (or lack thereof).
 Written words are one thing,
 but what the real words are logically, grammatically and in speech is another,
-and these two things don't always match.
-In fact, they mainly don't.
+and these two things don't always line up.
+In fact, the main rule is that they don't.
 We need to point it out,
 because not unlike a Wikipedia article about any math topic,
 or any explanation of what a monad is,
-there is this secret redefinition of reality going on
+there is a secret redefinition of reality in here
 that makes a lot of sense to those who already get it.
 
 To rid this paradox and establish the right understanding,
@@ -281,12 +300,14 @@ This is why it's still not a question (and in fact cannot be made into one witho
 This is where we have to admit that English only does this in certain patterns,
 but the implications remain.
 
-Tip: I just saved you from some ill-named linguistic jargon,
+Tip:
+
+I just saved you from some ill-named linguistic jargon,
 but here it is if you want to read up on it yourself:
 
-* verb-second language = V2 language
-* syntactic root verb = finite verb
-* subject-verb reordering = subject-verb inversion
+* verb-second word order = [V2 word order](https://en.wikipedia.org/wiki/V2_word_order)
+* syntactic root verb = [finite verb](https://en.wikipedia.org/wiki/Finite_verb)
+* subject-verb reordering = subject-verb [inversion](https://en.wikipedia.org/wiki/Inversion_(linguistics))
 
 ## An embedded clause can not itself be a question
 
@@ -325,8 +346,8 @@ With inversion (Nordic word order):
 
 > When reading **can a sentence that lacks a comma** lead you all the way to the end looking for the verb.
 
-You are never in the toilet
----------------------------
+Things that are good to be on, but not in
+-----------------------------------------
 
 Watch out: Prepositions don't translate one-to-one between language families.
 
@@ -353,6 +374,6 @@ Tip: Adverb the right verb
 Tip: Verb > Noun
 ----------------
 
-It is usually more efficient to say what you mean with verbs than nouns.
+It is often more efficient to reach for the verb for what you want to say than the noun.
 
 * let's have a talk → let's talk

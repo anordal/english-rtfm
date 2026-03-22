@@ -13,6 +13,7 @@ Be sure you got these right, not opposite:
 * affect ≠ effect: **To affect** is a verb ≠ **The effect** is a noun
 * rational ≠ rationale: **To be rational** is an adjective ≠ **The rationale** for something (the reason behind) is a noun
 * lose ≠ loose: **To lose** is a verb ≠ **Being loose** is an adjective
+* let's ≠ lets: Let's is a contraction of **let us** ≠ I let, but **he lets**
 
 Tip:
 
@@ -268,8 +269,8 @@ in order to remain verbs and not become prepositions:
 * "login" should have been either "inlogging" or "log in" for the same reason.
 * "passer-by" should have been bypasser for the same reason.
 
-English is a relaxed verb-second language, but enough to matter
----------------------------------------------------------------
+English is still mostly a verb-second language
+----------------------------------------------
 
 You have heard that English is an SVO (subject, verb, object) language,
 and that changing the order to VSO makes the sentence a question.
@@ -324,27 +325,54 @@ Good:
 > Do you know where he is?
 > He knows what this means.
 
-## Where English stops being a verb-second language, a comma can help the reader
+## Omitting commas are dangerous
 
-Hint: You don't say it like the rest of the Germanic language family, or do you?
+> Every evening the reflection of my ceiling lamp looks like a UFO I get terrified and I have to sacrifice a goat.
 
-> Where English stops being a verb-second language **can a comma** help the reader.
+Do I sacrifice a goat every evening? Without a comma, we don't see where the condition ends.
 
-The subject-verb inversion that other Germanic languages use here
-avoids certain ambiguities that would cause the reader to have to backtrack.
-This is why a comma here is good practice.
+Interpretation 1: Only when I see a UFO:
 
-Bad (Q.E.D.):
+> **Every evening the reflection of my ceiling lamp looks like a UFO**, I get terrified and I have to sacrifice a goat.
 
-> When reading a sentence that lacks a comma can lead you all the way to the end looking for the verb.
+Interpretation 2: Yes, every evening:
 
-Good:
+> **Every evening**, the reflection of my ceiling lamp looks like a UFO, I get terrified and I have to sacrifice a goat.
 
-> When reading, a sentence that lacks a comma can lead you all the way to the end looking for the verb.
+Why are commas like this so crucial in English?
+They are needed as replacements for the subject-verb reorderings
+that have fallen out of common use.
 
-With inversion (Nordic word order):
+Hint: All other Germanic languages are strict verb-second languages,
+so you can't push a condition or anything else in front of a sentence
+without changing it: To keep the verb in position 2 when
+you have displaced the subject from position 1,
+you obviously have to reorder the subject after the verb.
+And this also tells you where the condition stops!
 
-> When reading **can a sentence that lacks a comma** lead you all the way to the end looking for the verb.
+Just so you have seen it, here are those reorderings
+in Norwegian with English translations:
+
+Interpretation 1: Only when I see a UFO:
+
+> Norwegian: Hver kveld refleksjonen av taklampa mi ser ut som en UFO **blir jeg** vettskremt og jeg må ofre ei geit.
+
+> English: Every evening the reflection of my ceiling lamp looks like a UFO **get I** terrified and I have to sacrifice a goat.
+
+Interpretation 2: Yes, every evening:
+
+> Norwegian: Hver kveld **ser refleksjonen av taklampa mi** ut som en UFO, jeg blir vettskremt og jeg må ofre ei geit.
+
+> English: Every evening **looks the reflection of my ceiling lamp** like a UFO, I get terrified and I have to sacrifice a goat.
+
+Moral: This is where you should put a comma.
+Not because it's often ambiguous (it's not),
+but because your reader actaully needs it
+to read it right the first time:
+If your sentence reads like one long condition,
+then it isn't even a sentence,
+but the point where it stops making sense as that
+is past the point where the comma should have been.
 
 Things that are good to be on, but not in
 -----------------------------------------
@@ -365,6 +393,7 @@ Tip: Native words
 * prior to → before
 * utilize → use
 * elevated → hightened
+* inferior → worse
 
 Tip: Adverb the right verb
 --------------------------
